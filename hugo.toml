@@ -15,8 +15,8 @@ timeZone = "America/Sao_Paulo"
 
 [params]
   author = "Gustavo Marchesim"
-  description = "Aspirante a desenvolvedor, com foco em BackEnd"   # MOCK
-  tagline = "Meu blog pessoal de estudos e portfólio"   # MOCK
+  description = "Aspirante a desenvolvedor, com foco em BackEnd"
+  tagline = "Meu blog pessoal de estudos e portfólio"
   location = "Brasil"
   userStatusEmoji = "👋"
   github = "gustavomarchesim"
@@ -28,7 +28,7 @@ timeZone = "America/Sao_Paulo"
   bluesky = "gdam0.bsky.social"
   url = "https://gustavomarchesim.com"
   keywords = "blog, desenvolvimento"
-  avatar = "/images/images.jpeg"        # MOCK: coloque sua foto em static/images/
+  avatar = "/images/images.jpeg"
   headerIcon = "/images/logo.svg"
   favicon = "/images/favicon.svg"
   rss = true
