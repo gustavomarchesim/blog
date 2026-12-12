@@ -15,20 +15,20 @@ timeZone = "America/Sao_Paulo"
 
 [params]
   author = "Gustavo Marchesim"
-  description = "Bio de exemplo. Edite em hugo.toml."   # MOCK
-  tagline = "Descrição do site para buscadores. Edite em hugo.toml."   # MOCK
+  description = "Aspirante a desenvolvedor, com foco em BackEnd"   # MOCK
+  tagline = "Meu blog pessoal de estudos e portfólio"   # MOCK
   location = "Brasil"
   userStatusEmoji = "👋"
   github = "gustavomarchesim"
   # Descomente para exibir (o e-mail fica público):
   # email = "voce@exemplo.com"
-  # linkedin = "seu-usuario"
+  linkedin = "gustavomarchesim"
   # twitter = "seu-usuario"
   # instagram = "seu-usuario"
-  # bluesky = "seu-usuario"
+  bluesky = "gdam0.bsky.social"
   url = "https://gustavomarchesim.com"
   keywords = "blog, desenvolvimento"
-  avatar = "/images/avatar.svg"        # MOCK: coloque sua foto em static/images/
+  avatar = "/images/images.jpeg"        # MOCK: coloque sua foto em static/images/
   headerIcon = "/images/logo.svg"
   favicon = "/images/favicon.svg"
   rss = true
