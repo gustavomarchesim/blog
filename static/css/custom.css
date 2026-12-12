@@ -1,0 +1,8 @@
+/* Seus ajustes de CSS ficam aqui. */
+
+/* O cabecalho ja tem um logo central no celular. */
+@media (max-width: 767px) {
+  .Header-item.mobile-none {
+    display: none;
+  }
+}

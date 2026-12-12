@@ -1,0 +1,38 @@
+baseURL = "https://gustavomarchesim.com/"
+locale = "pt-BR"
+title = "Meu Blog"            # MOCK: título da aba do navegador
+theme = "github-style"
+timeZone = "America/Sao_Paulo"
+
+[pagination]
+  pagerSize = 10
+
+[markup.highlight]
+  noClasses = false           # usa as cores de código do tema
+
+[outputs]
+  home = ["html", "rss", "json"]   # json alimenta a busca do topo
+
+[params]
+  author = "Gustavo Marchesim"
+  description = "Bio de exemplo. Edite em hugo.toml."   # MOCK
+  tagline = "Descrição do site para buscadores. Edite em hugo.toml."   # MOCK
+  location = "Brasil"
+  userStatusEmoji = "👋"
+  github = "gustavomarchesim"
+  # Descomente para exibir (o e-mail fica público):
+  # email = "voce@exemplo.com"
+  # linkedin = "seu-usuario"
+  # twitter = "seu-usuario"
+  # instagram = "seu-usuario"
+  # bluesky = "seu-usuario"
+  url = "https://gustavomarchesim.com"
+  keywords = "blog, desenvolvimento"
+  avatar = "/images/avatar.svg"        # MOCK: coloque sua foto em static/images/
+  headerIcon = "/images/logo.svg"
+  favicon = "/images/favicon.svg"
+  rss = true
+  lastmod = false
+  custom_css = ["css/custom.css"]
+  enableSearch = true
+  enableGitalk = false
