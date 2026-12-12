@@ -21,6 +21,7 @@ function saudacao(nome: string): string {
 1. Escrever em Markdown
 2. Testar com `hugo server -D`
 3. Publicar com `git push`
+4. Publicar no meu dominio com `hugo --cleanDestinationDir && npx wrangler deploy`
 
 > Uma citação de exemplo.
 
