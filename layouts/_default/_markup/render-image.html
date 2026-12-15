@@ -1,0 +1,5 @@
+{{- /* O Obsidian grava "static/images/x.png"; no site o caminho é "/images/x.png". */ -}}
+{{- $src := .Destination | safeURL | string -}}
+{{- $src = replaceRE `^(\.\./)*/?static/` "/" $src -}}
+<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">
+{{- /* */ -}}

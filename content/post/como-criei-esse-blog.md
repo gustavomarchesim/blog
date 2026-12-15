@@ -1,8 +1,10 @@
 ---
-title: "Como montei este blog"
+title: Como montei este blog
 date: 2026-12-12T12:00:00-03:00
-summary: "Por que criei um blog começando do zero, e o que aprendi ao colocar ele no ar."
-tags: ["hugo", "cloudflare", "estudos"]
+summary: Por que criei um blog começando do zero, e o que aprendi ao colocar ele no ar.
+tags:
+  - hugo
+  - cloudflare
 ---
 
 Estou começando do zero em programação e criei este blog por dois motivos.

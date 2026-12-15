@@ -1,0 +1,14 @@
+{{- /* O Obsidian grava "content/post/x.md"; aqui vira a URL do post no site. */ -}}
+{{- $href := .Destination -}}
+{{- $u := urls.Parse $href -}}
+{{- if and (not $u.IsAbs) (hasSuffix $u.Path ".md") -}}
+  {{- $path := replaceRE `^/?content/` "/" $u.Path -}}
+  {{- with or (site.GetPage $path) (.PageInner.GetPage $path) -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $u.Fragment }}{{ $href = printf "%s#%s" $href (anchorize .) }}{{ end -}}
+  {{- else -}}
+    {{- warnf "Link para post inexistente ou rascunho: %s (em %s)" $u.Path .Page.File.Path -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /* */ -}}

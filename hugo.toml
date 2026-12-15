@@ -3,6 +3,7 @@ locale = "pt-BR"
 title = "Meu Blog"            # MOCK: título da aba do navegador
 theme = "github-style"
 timeZone = "America/Sao_Paulo"
+removePathAccents = true     # "Olá.md" vira /post/ola/
 
 [pagination]
   pagerSize = 10
